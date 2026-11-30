@@ -1,0 +1,10 @@
+title: Protection Racket
+description: The future of online services is paying every frontier model to attack you, then paying them again to fix what they found.
+theme: minima
+markdown: kramdown
+kramdown:
+  input: GFM
+plugins:
+  - jekyll-seo-tag
+exclude:
+  - README.md
