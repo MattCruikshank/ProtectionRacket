@@ -8,7 +8,7 @@ permalink: /
 
 *Shame if something happened to it.*
 
-Here is the business model of every online service for the rest of the decade:
+Here is part of the business model of every online service for the rest of the decade:
 
 1. Pay every frontier model to attack your site.
 2. Pay every frontier model to fix what they found.
