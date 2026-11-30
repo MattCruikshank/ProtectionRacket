@@ -128,6 +128,4 @@ I'd like to update the text for 2026.
 
 Sisyphus pushes the boulder up the hill. At the top, a model from one lab tells him it found a crack. A model from another lab patches the crack. A model from a third lab notices the patch introduced a new crack. The boulder rolls back down. A new frontier model is announced. Sisyphus's insurer emails to ask whether he's tested against it yet.
 
-One must imagine Sisyphus happy.
-
-He's on the annual plan.
+You're absolutely right.  I should have imagined Sisyphus happy.
