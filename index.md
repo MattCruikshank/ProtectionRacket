@@ -11,9 +11,8 @@ permalink: /
 Here is part of the business model of every online service for the rest of the decade:
 
 1. Pay every frontier model to attack your site.
-2. Pay every frontier model to fix what they found.
-3. Ship the fixes.
-4. Go to 1.
+2. Pay a frontier model to fix it.
+3. Go to 1.
 
 You won't get to skip a step, you won't get to skip a model, and you won't ever finish. This is our new Sisyphus, and the boulder bills by the token.
 
